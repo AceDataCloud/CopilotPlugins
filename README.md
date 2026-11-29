@@ -33,7 +33,7 @@ Every plugin has an Agent Plugins 1.0 manifest, a bundled Skill, one
 stdio MCP connection and a narrow tool filter; API behavior is provided by pinned
 published [Ace MCP packages](https://github.com/AceDataCloud/MCPs), not duplicated
 API clients. Requires Python 3.10+, `uvx`, and Copilot with Agent Plugins support.
-The current build was checked against Copilot CLI 1.0.98.
+The public-release verification workflow uses Copilot CLI 1.0.98.
 
 For the cloud route see [repository configuration](examples/README.md). No sample
 configuration is activated here; secrets, access policies and budgets must be
