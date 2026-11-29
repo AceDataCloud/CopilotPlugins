@@ -6,12 +6,12 @@
   },
   "metadata": {
     "description": "Independent ACE Music, Suno, Seedance, HappyHorse, GPT Image and Nano Banana integrations for GitHub Copilot.",
-    "version": "0.1.0"
+    "version": "0.1.1"
   },
   "plugins": [
     {
       "name": "suno-by-ace-data-cloud",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "description": "Suno by Ace Data Cloud: create audio, query the same asynchronous task, and retrieve its final media link.",
       "author": {
         "name": "Ace Data Cloud",
@@ -31,7 +31,7 @@
     },
     {
       "name": "seedance-by-ace-data-cloud",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "description": "Seedance by Ace Data Cloud: create video, query the same asynchronous task, and retrieve its final media link.",
       "author": {
         "name": "Ace Data Cloud",
@@ -50,7 +50,7 @@
     },
     {
       "name": "happyhorse-by-ace-data-cloud",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "description": "HappyHorse by Ace Data Cloud: create video, query the same asynchronous task, and retrieve its final media link.",
       "author": {
         "name": "Ace Data Cloud",
@@ -70,7 +70,7 @@
     },
     {
       "name": "gpt-image-by-ace-data-cloud",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "description": "GPT Image by Ace Data Cloud: create image, query the same asynchronous task, and retrieve its final media link.",
       "author": {
         "name": "Ace Data Cloud",
@@ -90,7 +90,7 @@
     },
     {
       "name": "nano-banana-by-ace-data-cloud",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "description": "Nano Banana by Ace Data Cloud: create image, query the same asynchronous task, and retrieve its final media link.",
       "author": {
         "name": "Ace Data Cloud",
@@ -110,7 +110,7 @@
     },
     {
       "name": "ace-music-by-ace-data-cloud",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "description": "ACE Music by Ace Data Cloud: create songs, query the same asynchronous task, and retrieve its final media link.",
       "author": {
         "name": "Ace Data Cloud",

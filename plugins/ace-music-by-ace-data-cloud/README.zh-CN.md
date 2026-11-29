@@ -6,7 +6,7 @@
 
 这是 Ace Data Cloud 提供的独立 ACE Music 集成，不冒充该服务官方。只安装这一项即可获得对应工具与同任务查询指引；不会增加或替换 Copilot 的默认 LLM 提供商。
 
-**源码版本：** 0.1.0。下面是 Ace 自有公开目录安装入口；也可固定包含此插件的已发布 Git tag。GitHub 默认 `awesome-copilot` 目录需独立审核，此处不宣称已收录。安装不会自动生成或充值。
+**源码版本：** 0.1.1。下面是 Ace 自有公开目录安装入口；也可固定包含此插件的已发布 Git tag。GitHub 默认 `awesome-copilot` 目录需独立审核，此处不宣称已收录。安装不会自动生成或充值。
 
 ## 1. 安装单服务插件
 
@@ -17,11 +17,11 @@ copilot plugin marketplace add AceDataCloud/CopilotPlugins
 copilot plugin install ace-music-by-ace-data-cloud@ace-data-cloud
 ```
 
-当前是 Ace 自有公开源码 marketplace；官方收录另行审核，不把手动加目录算作官方默认发现。需支持 Agent Plugins 1.0 的 Copilot、Python 3.10+ 与 `uvx`。使用公开包 `mcp-acemusic==2026.11.18.0`；底层 API 仍由 MCPs 单一源码维护。
+当前是 Ace 自有公开源码 marketplace；官方收录另行审核，不把手动加目录算作官方默认发现。需支持 Agent Plugins 1.0 的 Copilot、Python 3.10+ 与 `uvx`。使用公开包 `mcp-acemusic==2026.11.29.0`；底层 API 仍由 MCPs 单一源码维护。
 
 ## 2. 注册、登录与 API Token
 
-打开 [Ace Applications](https://platform.acedata.cloud/console/applications?utm_source=github_copilot&utm_medium=referral&utm_campaign=evergreen) 注册/登录；没有通用应用时点 **Initialize General Application**。打开 **General application**，核对 ACE Music 权限、[当前价格](https://platform.acedata.cloud/models?utm_source=github_copilot&utm_medium=referral&utm_campaign=evergreen)和余额。直接复制已有 API key，或 **Manage Keys → Create** 创建独立 Copilot key；按需限制到期日、用量及 API。允许列表应含创建与查询：`/acemusic/audios`, `/acemusic/lyrics`, `/acemusic/tasks`。
+打开 [Ace Applications](https://platform.acedata.cloud/console/applications?utm_source=github_copilot&utm_medium=referral&utm_campaign=evergreen) 注册/登录；没有通用应用时点 **Initialize General Application**。打开 **General application**，核对 ACE Music 权限、[当前价格](https://platform.acedata.cloud/models?utm_source=github_copilot&utm_medium=referral&utm_campaign=evergreen)和余额。直接复制已有 API key，或 **Manage Keys → Create** 创建独立 Copilot key；按需限制到期日、用量及 API。允许列表应含创建与查询：`/acemusic/audios`, `/acemusic/lyrics`, `/acemusic/assets`, `/acemusic/tasks`。
 
 ![真实 Ace 控制台原图：复制或管理 key](https://raw.githubusercontent.com/AceDataCloud/SunoDify/8d3d03570e73324220f111f7fe343da0792a8071/_assets/tutorial/get-api-key-en.png)
 ![真实 Ace 控制台原图：创建独立 key](https://raw.githubusercontent.com/AceDataCloud/SunoDify/8d3d03570e73324220f111f7fe343da0792a8071/_assets/tutorial/create-api-key-en.png)

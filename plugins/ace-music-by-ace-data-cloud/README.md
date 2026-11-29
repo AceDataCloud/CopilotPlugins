@@ -6,7 +6,7 @@
 
 A separately installable ACE Music plugin for Copilot CLI and repository cloud-agent plugin configuration. Ace Data Cloud provides this integration and its API access; this is not an official plugin from the ACE Music service owner. It does not change Copilot's LLM provider.
 
-**Source version:** 0.1.0. Use the public Ace marketplace below or pin a published Git tag that includes this plugin. GitHub's built-in `awesome-copilot` listing is a separate review and is not claimed here. Installing a plugin does not buy service credits or start generation.
+**Source version:** 0.1.1. Use the public Ace marketplace below or pin a published Git tag that includes this plugin. GitHub's built-in `awesome-copilot` listing is a separate review and is not claimed here. Installing a plugin does not buy service credits or start generation.
 
 ## 1. Install only this service
 
@@ -17,13 +17,13 @@ copilot plugin marketplace add AceDataCloud/CopilotPlugins
 copilot plugin install ace-music-by-ace-data-cloud@ace-data-cloud
 ```
 
-Once an official listing is approved, its exact listing link and official install command will be added here. Until then this is Ace's public source marketplace, not GitHub's default catalog. Requires Copilot CLI with Agent Plugins 1.0 support, Python 3.10+, `uvx`, and HTTPS access to PyPI and `api.acedata.cloud`. The plugin reuses [`mcp-acemusic==2026.11.18.0`](https://pypi.org/project/mcp-acemusic/2026.11.18.0/); API implementation stays in [MCPs](https://github.com/AceDataCloud/MCPs), with a narrow ACE Music tool filter here.
+Once an official listing is approved, its exact listing link and official install command will be added here. Until then this is Ace's public source marketplace, not GitHub's default catalog. Requires Copilot CLI with Agent Plugins 1.0 support, Python 3.10+, `uvx`, and HTTPS access to PyPI and `api.acedata.cloud`. The plugin reuses [`mcp-acemusic==2026.11.29.0`](https://pypi.org/project/mcp-acemusic/2026.11.29.0/); API implementation stays in [MCPs](https://github.com/AceDataCloud/MCPs), with a narrow ACE Music tool filter here.
 
 ## 2. Register or sign in and get the right key
 
 1. Open [Ace Data Cloud Applications](https://platform.acedata.cloud/console/applications?utm_source=github_copilot&utm_medium=referral&utm_campaign=evergreen) and register/sign in. If necessary choose **Initialize General Application**.
 2. Open **General application**, check ACE Music access, [current pricing](https://platform.acedata.cloud/models?utm_source=github_copilot&utm_medium=referral&utm_campaign=evergreen) and balance. Copy its API key, or choose **Manage Keys → Create** for a dedicated Copilot key.
-3. Set expiry and restrictions appropriate to your workflow. If **Allowed APIs** is enabled, permit generation **and** task retrieval: `/acemusic/audios`, `/acemusic/lyrics`, `/acemusic/tasks`. Copy the token value without `Bearer `; a `platform-...` management token is not a service API key.
+3. Set expiry and restrictions appropriate to your workflow. If **Allowed APIs** is enabled, permit generation **and** task retrieval: `/acemusic/audios`, `/acemusic/lyrics`, `/acemusic/assets`, `/acemusic/tasks`. Copy the token value without `Bearer `; a `platform-...` management token is not a service API key.
 
 ![Existing real Ace console screenshot: copy API key or Manage Keys](https://raw.githubusercontent.com/AceDataCloud/SunoDify/8d3d03570e73324220f111f7fe343da0792a8071/_assets/tutorial/get-api-key-en.png)
 ![Existing real Ace console screenshot: create a dedicated key](https://raw.githubusercontent.com/AceDataCloud/SunoDify/8d3d03570e73324220f111f7fe343da0792a8071/_assets/tutorial/create-api-key-en.png)
