@@ -31,7 +31,7 @@ def main():
         print(f"Set {keys[0]} in your private environment before starting this plugin.", file=sys.stderr)
         return 2
     if token.startswith("platform-"):
-        print("This media plugin requires a service API key, not a Platform Token.", file=sys.stderr)
+        print("This plugin requires a service API key. Use a raw application API token.", file=sys.stderr)
         return 2
 
     env = {**os.environ, "ACEDATACLOUD_API_TOKEN": token}
