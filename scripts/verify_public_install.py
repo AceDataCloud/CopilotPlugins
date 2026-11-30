@@ -27,7 +27,7 @@ def main():
     commands = [
         ["--version"],
         ["plugin", "marketplace", "add", "AceDataCloud/CopilotPlugins#" + args.tag],
-        ["plugin", "marketplace", "browse", "ace-data-cloud", "--json"],
+        ["plugin", "marketplace", "browse", "ace-data-cloud"],
         *[["plugin", "install", service["slug"] + "@ace-data-cloud"] for service in services],
         ["plugin", "list", "--json"],
         ["mcp", "list", "--json"],
@@ -41,15 +41,21 @@ def main():
     try:
         for command in commands:
             result = subprocess.run(["copilot", *command], text=True, capture_output=True, timeout=90)
+            if command == ["plugin", "list", "--json"] and result.returncode and "unknown option '--json'" in result.stderr:
+                command = command[:-1]
+                result = subprocess.run(["copilot", *command], text=True, capture_output=True, timeout=90)
             report["commands"].append({"args": command, "exit_code": result.returncode,
                                        "stdout": result.stdout, "stderr": result.stderr})
             if result.returncode:
                 raise RuntimeError("Copilot command failed: " + " ".join(command))
-        installed = json.loads(report["commands"][-2]["stdout"])
+        install_report = report["commands"][-2]
+        if install_report["args"][-1] == "--json":
+            installed = {(p["name"], p["version"]) for p in json.loads(install_report["stdout"]) if p["enabled"]}
+        else:
+            installed = set(re.findall(r"^\s*• ([a-z0-9-]+)@ace-data-cloud \(v([0-9.]+)\)\s*$", install_report["stdout"], re.M))
         servers = json.loads(report["commands"][-1]["stdout"])["mcpServers"]
         for service in services:
-            matching = [p for p in installed if p["name"] == service["slug"]]
-            if len(matching) != 1 or not matching[0]["enabled"] or matching[0]["version"] != args.tag[1:]:
+            if (service["slug"], args.tag[1:]) not in installed:
                 raise RuntimeError("Published plugin/version not installed: " + service["slug"])
             config = servers.get("ace-" + service["id"], {})
             if config.get("sourcePlugin") != service["slug"] or config.get("source") != "plugin":

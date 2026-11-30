@@ -43,6 +43,8 @@ python3 -m unittest discover -s tests -v
 git diff --check
 ```
 
+For a repository workflow with existing task IDs, see [Review media fixtures in Copilot](examples/media-fixture-review.md).
+
 Catalog, bridge and builder are the sources of the materialized packages. All
 checks are local, use a fake MCP process where needed and submit no paid requests.
 Use an isolated `COPILOT_HOME`/`COPILOT_CACHE_HOME` for install verification so

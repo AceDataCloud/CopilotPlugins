@@ -1,5 +1,5 @@
 {
-  "version": "0.1.0",
+  "version": "0.1.1",
   "services": [
     {
       "id": "suno",
@@ -156,7 +156,7 @@
       "title": "ACE Music",
       "slug": "ace-music-by-ace-data-cloud",
       "package": "mcp-acemusic",
-      "version": "2026.11.18.0",
+      "version": "2026.11.29.0",
       "repo": "AceMusicMCP",
       "keywords": [
         "acemusic",
@@ -177,7 +177,10 @@
         "acemusic_mashup_audio",
         "acemusic_get_task",
         "acemusic_get_tasks_batch",
-        "acemusic_list_tasks"
+        "acemusic_list_tasks",
+        "acemusic_upload_asset",
+        "acemusic_get_asset",
+        "acemusic_list_assets"
       ],
       "inspect_tool": "acemusic_list_models",
       "create_tool": "acemusic_generate_music",
@@ -185,6 +188,7 @@
       "api_paths": [
         "/acemusic/audios",
         "/acemusic/lyrics",
+        "/acemusic/assets",
         "/acemusic/tasks"
       ],
       "output": "songs",
