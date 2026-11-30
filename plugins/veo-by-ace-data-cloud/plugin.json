@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "veo-by-ace-data-cloud",
+  "version": "0.1.2",
+  "description": "Audit owned Veo video fixtures used by playback regression tests and their original task IDs.",
+  "author": {
+    "name": "Ace Data Cloud",
+    "url": "https://github.com/AceDataCloud"
+  },
+  "repository": "https://github.com/AceDataCloud/CopilotPlugins",
+  "homepage": "https://github.com/AceDataCloud/CopilotPlugins",
+  "license": "MIT",
+  "keywords": [
+    "veo",
+    "video",
+    "fixtures",
+    "copilot"
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "ace-music-by-ace-data-cloud",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "ACE Music by Ace Data Cloud: create songs, query the same asynchronous task, and retrieve its final media link.",
   "author": {
     "name": "Ace Data Cloud",

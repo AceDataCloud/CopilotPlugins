@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "suno-by-ace-data-cloud",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Suno by Ace Data Cloud: create audio, query the same asynchronous task, and retrieve its final media link.",
   "author": {
     "name": "Ace Data Cloud",

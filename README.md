@@ -1,6 +1,7 @@
 # Independent service plugins for GitHub Copilot
 
-Install any of these six integrations from the Ace Data Cloud marketplace.
+Install published integrations from the Ace Data Cloud marketplace. The source
+catalog also contains new candidates for documentation and fixture reviews.
 
 | Plugin | Use | Setup |
 | --- | --- | --- |
@@ -10,6 +11,10 @@ Install any of these six integrations from the Ace Data Cloud marketplace.
 | HappyHorse by Ace Data Cloud | Video generation and same-task lookup | [English](plugins/happyhorse-by-ace-data-cloud/README.md) / [中文](plugins/happyhorse-by-ace-data-cloud/README.zh-CN.md) |
 | GPT Image by Ace Data Cloud | Image generation/editing and same-task lookup | [English](plugins/gpt-image-by-ace-data-cloud/README.md) / [中文](plugins/gpt-image-by-ace-data-cloud/README.zh-CN.md) |
 | Nano Banana by Ace Data Cloud | Image generation/editing and same-task lookup | [English](plugins/nano-banana-by-ace-data-cloud/README.md) / [中文](plugins/nano-banana-by-ace-data-cloud/README.zh-CN.md) |
+| Veo by Ace Data Cloud | Playback regression fixture review with original task lookup | [English](plugins/veo-by-ace-data-cloud/README.md) / [中文](plugins/veo-by-ace-data-cloud/README.zh-CN.md) |
+| Seedream by Ace Data Cloud | Visual regression fixture review with original task lookup | [English](plugins/seedream-by-ace-data-cloud/README.md) / [中文](plugins/seedream-by-ace-data-cloud/README.zh-CN.md) |
+| Wan by Ace Data Cloud | Media pipeline fixture review with original task lookup | [English](plugins/wan-by-ace-data-cloud/README.md) / [中文](plugins/wan-by-ace-data-cloud/README.zh-CN.md) |
+| Google Search (SERP) by Ace Data Cloud | Public dependency migration and release-note evidence | [English](plugins/google-search-by-ace-data-cloud/README.md) / [中文](plugins/google-search-by-ace-data-cloud/README.zh-CN.md) |
 
 Ace Data Cloud maintains this publisher marketplace for GitHub Copilot CLI.
 
@@ -28,7 +33,7 @@ Every plugin has an Agent Plugins 1.0 manifest, a bundled Skill, one
 stdio MCP connection and a narrow tool filter; API behavior is provided by pinned
 published [Ace MCP packages](https://github.com/AceDataCloud/MCPs), not duplicated
 API clients. Requires Python 3.10+, `uvx`, and Copilot with Agent Plugins support.
-The current build was checked against Copilot CLI 1.0.98.
+The public-release verification workflow uses Copilot CLI 1.0.98.
 
 For the cloud route see [repository configuration](examples/README.md). No sample
 configuration is activated here; secrets, access policies and budgets must be
@@ -44,6 +49,8 @@ git diff --check
 ```
 
 For a repository workflow with existing task IDs, see [Review media fixtures in Copilot](examples/media-fixture-review.md).
+The new fixture candidates can also check saved task responses without access to
+an API key or the network. [Offline developer workflows](examples/developer-candidates.md)
 
 Catalog, bridge and builder are the sources of the materialized packages. All
 checks are local, use a fake MCP process where needed and submit no paid requests.

@@ -5,13 +5,13 @@
     "email": "dev@acedata.cloud"
   },
   "metadata": {
-    "description": "Independent ACE Music, Suno, Seedance, HappyHorse, GPT Image and Nano Banana integrations for GitHub Copilot.",
-    "version": "0.1.1"
+    "description": "Independent media and documentation research integrations for GitHub Copilot.",
+    "version": "0.1.2"
   },
   "plugins": [
     {
       "name": "suno-by-ace-data-cloud",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "description": "Suno by Ace Data Cloud: create audio, query the same asynchronous task, and retrieve its final media link.",
       "author": {
         "name": "Ace Data Cloud",
@@ -31,7 +31,7 @@
     },
     {
       "name": "seedance-by-ace-data-cloud",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "description": "Seedance by Ace Data Cloud: create video, query the same asynchronous task, and retrieve its final media link.",
       "author": {
         "name": "Ace Data Cloud",
@@ -50,7 +50,7 @@
     },
     {
       "name": "happyhorse-by-ace-data-cloud",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "description": "HappyHorse by Ace Data Cloud: create video, query the same asynchronous task, and retrieve its final media link.",
       "author": {
         "name": "Ace Data Cloud",
@@ -70,7 +70,7 @@
     },
     {
       "name": "gpt-image-by-ace-data-cloud",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "description": "GPT Image by Ace Data Cloud: create image, query the same asynchronous task, and retrieve its final media link.",
       "author": {
         "name": "Ace Data Cloud",
@@ -90,7 +90,7 @@
     },
     {
       "name": "nano-banana-by-ace-data-cloud",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "description": "Nano Banana by Ace Data Cloud: create image, query the same asynchronous task, and retrieve its final media link.",
       "author": {
         "name": "Ace Data Cloud",
@@ -110,7 +110,7 @@
     },
     {
       "name": "ace-music-by-ace-data-cloud",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "description": "ACE Music by Ace Data Cloud: create songs, query the same asynchronous task, and retrieve its final media link.",
       "author": {
         "name": "Ace Data Cloud",
@@ -128,6 +128,82 @@
         "acedatacloud"
       ],
       "source": "./plugins/ace-music-by-ace-data-cloud"
+    },
+    {
+      "name": "veo-by-ace-data-cloud",
+      "version": "0.1.2",
+      "description": "Audit owned Veo video fixtures used by playback regression tests and their original task IDs.",
+      "author": {
+        "name": "Ace Data Cloud",
+        "url": "https://github.com/AceDataCloud"
+      },
+      "homepage": "https://github.com/AceDataCloud/CopilotPlugins",
+      "repository": "https://github.com/AceDataCloud/CopilotPlugins",
+      "license": "MIT",
+      "keywords": [
+        "veo",
+        "video",
+        "fixtures",
+        "copilot"
+      ],
+      "source": "./plugins/veo-by-ace-data-cloud"
+    },
+    {
+      "name": "seedream-by-ace-data-cloud",
+      "version": "0.1.2",
+      "description": "Verify owned Seedream task outputs before using them as image fixtures in visual regression tests.",
+      "author": {
+        "name": "Ace Data Cloud",
+        "url": "https://github.com/AceDataCloud"
+      },
+      "homepage": "https://github.com/AceDataCloud/CopilotPlugins",
+      "repository": "https://github.com/AceDataCloud/CopilotPlugins",
+      "license": "MIT",
+      "keywords": [
+        "seedream",
+        "image",
+        "fixtures",
+        "copilot"
+      ],
+      "source": "./plugins/seedream-by-ace-data-cloud"
+    },
+    {
+      "name": "wan-by-ace-data-cloud",
+      "version": "0.1.2",
+      "description": "Review the original Wan video task and available resolution metadata for media pipeline fixtures.",
+      "author": {
+        "name": "Ace Data Cloud",
+        "url": "https://github.com/AceDataCloud"
+      },
+      "homepage": "https://github.com/AceDataCloud/CopilotPlugins",
+      "repository": "https://github.com/AceDataCloud/CopilotPlugins",
+      "license": "MIT",
+      "keywords": [
+        "wan",
+        "video",
+        "fixtures",
+        "copilot"
+      ],
+      "source": "./plugins/wan-by-ace-data-cloud"
+    },
+    {
+      "name": "google-search-by-ace-data-cloud",
+      "version": "0.1.2",
+      "description": "Find public package migration documentation and release notes before proposing repository changes.",
+      "author": {
+        "name": "Ace Data Cloud",
+        "url": "https://github.com/AceDataCloud"
+      },
+      "homepage": "https://github.com/AceDataCloud/CopilotPlugins",
+      "repository": "https://github.com/AceDataCloud/CopilotPlugins",
+      "license": "MIT",
+      "keywords": [
+        "serp",
+        "google-search",
+        "documentation",
+        "copilot"
+      ],
+      "source": "./plugins/google-search-by-ace-data-cloud"
     }
   ]
 }

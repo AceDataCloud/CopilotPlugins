@@ -46,5 +46,57 @@
     "sha256": "52deddfc87b9adf1a215e4c69395c65890701ce87a5c7c084cd91b684c46ba35",
     "date": "2026-11-22",
     "purpose": "ACE Music service icon"
+  },
+  {
+    "plugin": "veo-by-ace-data-cloud",
+    "path": "plugins/veo-by-ace-data-cloud/assets/icon.png",
+    "source_url": "https://github.com/AceDataCloud/VeoMCP/blob/47062c1c255f968c6e4ce77df3422ace9c9ac030/vscode/icon.png",
+    "blob_sha": "e9d890231c7d5d19050c8035cf10059678ab42d9",
+    "sha256": "9a8cab847868f8862e5896f75b030052354d32a55881730fe49c556ac1b50bd5",
+    "dimensions": [
+      256,
+      256
+    ],
+    "date": "2026-11-30",
+    "purpose": "existing product icon from pinned published MCP source"
+  },
+  {
+    "plugin": "seedream-by-ace-data-cloud",
+    "path": "plugins/seedream-by-ace-data-cloud/assets/icon.png",
+    "source_url": "https://github.com/AceDataCloud/SeedreamMCP/blob/fd9ae5f7bf13593ec2f2f880b52c7a916551ad7d/vscode/icon.png",
+    "blob_sha": "827b2f75780e82cc0ff4200aa5327a07fa16dc54",
+    "sha256": "19e37bd292d09275f3aa15c036f3a473e423d737c9f987e96dc5b8a1200551d0",
+    "dimensions": [
+      256,
+      256
+    ],
+    "date": "2026-11-30",
+    "purpose": "existing product icon from pinned published MCP source"
+  },
+  {
+    "plugin": "wan-by-ace-data-cloud",
+    "path": "plugins/wan-by-ace-data-cloud/assets/icon.png",
+    "source_url": "https://github.com/AceDataCloud/WanMCP/blob/8bcecf8f2295640e5e55350a41c91d986d4c2963/vscode/icon.png",
+    "blob_sha": "e99d88305576c6da8a50087ba53bb26c572dd4c2",
+    "sha256": "b484933851105ea7b253d22c6cc3d8350e9345fd03aba16568a51de69f8bd2b5",
+    "dimensions": [
+      256,
+      256
+    ],
+    "date": "2026-11-30",
+    "purpose": "existing product icon from pinned published MCP source"
+  },
+  {
+    "plugin": "google-search-by-ace-data-cloud",
+    "path": "plugins/google-search-by-ace-data-cloud/assets/icon.png",
+    "source_url": "https://github.com/AceDataCloud/SerpMCP/blob/287f279f2fff1f6715b61f9951970db70f4d1d90/vscode/icon.png",
+    "blob_sha": "b2fb672e165f4fa8471892955cda1091c74a4ca0",
+    "sha256": "cf8b5ead614e5ef7aed0f0a3de1b490563a3812c00f5328ec66d8efc16a2bfc1",
+    "dimensions": [
+      256,
+      256
+    ],
+    "date": "2026-11-30",
+    "purpose": "existing product icon from pinned published MCP source"
   }
 ]

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "wan-by-ace-data-cloud",
+  "version": "0.1.2",
+  "description": "Review the original Wan video task and available resolution metadata for media pipeline fixtures.",
+  "author": {
+    "name": "Ace Data Cloud",
+    "url": "https://github.com/AceDataCloud"
+  },
+  "repository": "https://github.com/AceDataCloud/CopilotPlugins",
+  "homepage": "https://github.com/AceDataCloud/CopilotPlugins",
+  "license": "MIT",
+  "keywords": [
+    "wan",
+    "video",
+    "fixtures",
+    "copilot"
+  ]
+}
