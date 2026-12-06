@@ -11,7 +11,7 @@ Audit owned Veo video fixtures used by playback regression tests and their origi
 Register a public tag that contains this plugin once released. The publisher marketplace supports independent installation for each product. [GitHub plugin installation guide](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/plugins-finding-installing)
 
 ```sh
-copilot plugin marketplace add AceDataCloud/CopilotPlugins#v0.1.2
+copilot plugin marketplace add AceDataCloud/CopilotPlugins#v0.1.3
 copilot plugin install veo-by-ace-data-cloud@ace-data-cloud
 ```
 
