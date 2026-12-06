@@ -9,7 +9,7 @@
 发布后使用包含此插件的公开 tag 安装。每个产品都有独立安装 ID。
 
 ```sh
-copilot plugin marketplace add AceDataCloud/CopilotPlugins#v0.1.2
+copilot plugin marketplace add AceDataCloud/CopilotPlugins#v0.1.3
 copilot plugin install wan-by-ace-data-cloud@ace-data-cloud
 ```
 

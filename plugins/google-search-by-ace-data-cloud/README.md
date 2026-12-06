@@ -11,7 +11,7 @@ Find public package migration documentation and release notes before proposing r
 Register a public tag that contains this plugin once released. The publisher marketplace supports independent installation for each product. [GitHub plugin installation guide](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/plugins-finding-installing)
 
 ```sh
-copilot plugin marketplace add AceDataCloud/CopilotPlugins#v0.1.2
+copilot plugin marketplace add AceDataCloud/CopilotPlugins#v0.1.3
 copilot plugin install google-search-by-ace-data-cloud@ace-data-cloud
 ```
 
