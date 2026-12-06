@@ -24,7 +24,6 @@ copilot plugin install ace-music-by-ace-data-cloud@ace-data-cloud
 打开 [Ace Applications](https://platform.acedata.cloud/console/applications?utm_source=github_copilot&utm_medium=referral&utm_campaign=evergreen) 注册/登录；没有通用应用时点 **Initialize General Application**。打开 **General application**，核对 ACE Music 权限、[当前价格](https://platform.acedata.cloud/models?utm_source=github_copilot&utm_medium=referral&utm_campaign=evergreen)和余额。直接复制已有 API key，或 **Manage Keys → Create** 创建独立 Copilot key；按需限制到期日、用量及 API。允许列表应含创建与查询：`/acemusic/audios`, `/acemusic/lyrics`, `/acemusic/assets`, `/acemusic/tasks`。
 
 ![真实 Ace 控制台原图：复制或管理 key](https://raw.githubusercontent.com/AceDataCloud/SunoDify/8d3d03570e73324220f111f7fe343da0792a8071/_assets/tutorial/get-api-key-en.png)
-![真实 Ace 控制台原图：创建独立 key](https://raw.githubusercontent.com/AceDataCloud/SunoDify/8d3d03570e73324220f111f7fe343da0792a8071/_assets/tutorial/create-api-key-en.png)
 
 原图来自 SunoDify 的公共 Ace 密钥页面，2026-10-18 复用，凭据已遮蔽；不是 Dify 授权步骤移植，也不是新的 Copilot 界面截图。只复制 token 本身，不带 `Bearer `；`platform-...` 管理 token 不适用。
 
