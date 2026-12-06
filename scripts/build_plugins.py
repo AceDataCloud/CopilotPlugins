@@ -8,7 +8,6 @@ ROOT = Path(__file__).resolve().parent.parent
 CATALOG = json.loads((ROOT / 'catalog.json').read_text())
 REPO = 'https://github.com/AceDataCloud/CopilotPlugins'
 KEY_IMAGE = 'https://raw.githubusercontent.com/AceDataCloud/SunoDify/8d3d03570e73324220f111f7fe343da0792a8071/_assets/tutorial/get-api-key-en.png'
-CREATE_IMAGE = 'https://raw.githubusercontent.com/AceDataCloud/SunoDify/8d3d03570e73324220f111f7fe343da0792a8071/_assets/tutorial/create-api-key-en.png'
 
 
 def cta(path):
@@ -160,9 +159,8 @@ Once an official listing is approved, its exact listing link and official instal
 3. Set expiry and restrictions appropriate to your workflow. If **Allowed APIs** is enabled, permit generation **and** task retrieval: {paths}. Copy the token value without `Bearer `; a `platform-...` management token is not a service API key.
 
 ![Existing real Ace console screenshot: copy API key or Manage Keys]({KEY_IMAGE})
-![Existing real Ace console screenshot: create a dedicated key]({CREATE_IMAGE})
 
-These are redacted Ace Console screenshots reused from the [SunoDify tutorial](https://github.com/AceDataCloud/SunoDify/blob/8d3d03570e73324220f111f7fe343da0792a8071/README.md), retrieved for this guide on 2026-10-18. The Dify-specific authorization controls are not Copilot controls; only the shared Ace key pages are reused.
+This redacted Ace Console screenshot comes from the [SunoDify tutorial](https://github.com/AceDataCloud/SunoDify/blob/8d3d03570e73324220f111f7fe343da0792a8071/README.md), retrieved for this guide on 2026-10-18. The Dify-specific authorization controls are not Copilot controls; only the shared Ace key page is reused.
 
 ## 3. Supply the key privately
 
@@ -227,7 +225,6 @@ Only the names in `service.json` are exposed by the transport filter, including 
 打开 [Ace Applications]({cta('console/applications')}) 注册/登录；没有通用应用时点 **Initialize General Application**。打开 **General application**，核对 {title} 权限、[当前价格]({cta('models')})和余额。直接复制已有 API key，或 **Manage Keys → Create** 创建独立 Copilot key；按需限制到期日、用量及 API。允许列表应含创建与查询：{paths}。
 
 ![真实 Ace 控制台原图：复制或管理 key]({KEY_IMAGE})
-![真实 Ace 控制台原图：创建独立 key]({CREATE_IMAGE})
 
 原图来自 SunoDify 的公共 Ace 密钥页面，2026-10-18 复用，凭据已遮蔽；不是 Dify 授权步骤移植，也不是新的 Copilot 界面截图。只复制 token 本身，不带 `Bearer `；`platform-...` 管理 token 不适用。
 

@@ -26,9 +26,8 @@ Once an official listing is approved, its exact listing link and official instal
 3. Set expiry and restrictions appropriate to your workflow. If **Allowed APIs** is enabled, permit generation **and** task retrieval: `/nano-banana/images`, `/nano-banana/tasks`. Copy the token value without `Bearer `; a `platform-...` management token is not a service API key.
 
 ![Existing real Ace console screenshot: copy API key or Manage Keys](https://raw.githubusercontent.com/AceDataCloud/SunoDify/8d3d03570e73324220f111f7fe343da0792a8071/_assets/tutorial/get-api-key-en.png)
-![Existing real Ace console screenshot: create a dedicated key](https://raw.githubusercontent.com/AceDataCloud/SunoDify/8d3d03570e73324220f111f7fe343da0792a8071/_assets/tutorial/create-api-key-en.png)
 
-These are redacted Ace Console screenshots reused from the [SunoDify tutorial](https://github.com/AceDataCloud/SunoDify/blob/8d3d03570e73324220f111f7fe343da0792a8071/README.md), retrieved for this guide on 2026-10-18. The Dify-specific authorization controls are not Copilot controls; only the shared Ace key pages are reused.
+This redacted Ace Console screenshot comes from the [SunoDify tutorial](https://github.com/AceDataCloud/SunoDify/blob/8d3d03570e73324220f111f7fe343da0792a8071/README.md), retrieved for this guide on 2026-10-18. The Dify-specific authorization controls are not Copilot controls; only the shared Ace key page is reused.
 
 ## 3. Supply the key privately
 
