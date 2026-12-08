@@ -51,15 +51,15 @@ for line in sys.stdin:
 
     def test_missing_key_stops_before_package_start(self):
         env = {k: v for k, v in os.environ.items() if not k.startswith(("ACEDATACLOUD_", "COPILOT_MCP_"))}
-        result = subprocess.run(["python3", str(ROOT / "plugins/suno-by-ace-data-cloud/scripts/mcp_bridge.py")],
+        result = subprocess.run(["python3", str(ROOT / "plugins/seedance-by-ace-data-cloud/scripts/mcp_bridge.py")],
                                 input="", capture_output=True, text=True, env=env)
         self.assertEqual(result.returncode, 2)
         self.assertEqual(result.stdout, "")
-        self.assertIn("ACEDATACLOUD_SUNO_API_TOKEN", result.stderr)
+        self.assertIn("ACEDATACLOUD_SEEDANCE_API_TOKEN", result.stderr)
 
     def test_platform_token_rejected_before_package_start(self):
-        env = {**os.environ, "ACEDATACLOUD_SUNO_API_TOKEN": "platform-unit-test-only"}
-        result = subprocess.run(["python3", str(ROOT / "plugins/suno-by-ace-data-cloud/scripts/mcp_bridge.py")],
+        env = {**os.environ, "ACEDATACLOUD_SEEDANCE_API_TOKEN": "platform-unit-test-only"}
+        result = subprocess.run(["python3", str(ROOT / "plugins/seedance-by-ace-data-cloud/scripts/mcp_bridge.py")],
                                 input="", capture_output=True, text=True, env=env)
         self.assertEqual(result.returncode, 2)
         self.assertNotIn("platform-unit-test-only", result.stdout + result.stderr)

@@ -32,10 +32,10 @@ class MediaFixtureTests(unittest.TestCase):
             with self.subTest(extra=extra), self.assertRaises(ValueError):
                 validate_record("wan", "original", {"id": "original", "response": {**base, **extra}})
 
-    def test_candidate_tools_limit_media_and_search_to_review_boundaries(self):
+    def test_media_review_tools_and_migrated_services(self):
         services = {row["id"]: row for row in json.loads((ROOT / "catalog.json").read_text())["services"]}
         for name in ("veo", "seedream", "wan"):
             self.assertEqual(services[name]["tools"], [services[name]["inspect_tool"], services[name]["query_tool"]])
             self.assertEqual(services[name]["api_paths"], [f"/{name}/tasks"])
-        self.assertEqual(services["serp"]["tools"], ["serp_list_search_types", "serp_google_search"])
-        self.assertIn("explicit approval", services["serp"]["developer_workflow"]["instructions"])
+        self.assertNotIn("serp", services)
+        self.assertNotIn("suno", services)

@@ -12,15 +12,15 @@ ID there. Until then, the documented alternative is a user-added marketplace:
 ```json
 {
   "extraKnownMarketplaces": {
-    "ace-data-cloud": {
+    "acedatacloud-suno-copilot": {
       "source": {
         "source": "github",
-        "repo": "AceDataCloud/CopilotPlugins"
+        "repo": "AceDataCloud/SunoMCP"
       }
     }
   },
   "enabledPlugins": {
-    "suno-by-ace-data-cloud@ace-data-cloud": true
+    "suno-by-ace-data-cloud@acedatacloud-suno-copilot": true
   }
 }
 ```
