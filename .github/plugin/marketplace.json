@@ -10,26 +10,6 @@
   },
   "plugins": [
     {
-      "name": "suno-by-ace-data-cloud",
-      "version": "0.1.3",
-      "description": "Suno by Ace Data Cloud: create audio, query the same asynchronous task, and retrieve its final media link.",
-      "author": {
-        "name": "Ace Data Cloud",
-        "url": "https://github.com/AceDataCloud"
-      },
-      "homepage": "https://github.com/AceDataCloud/CopilotPlugins",
-      "repository": "https://github.com/AceDataCloud/CopilotPlugins",
-      "license": "MIT",
-      "keywords": [
-        "suno",
-        "music",
-        "audio",
-        "copilot",
-        "acedatacloud"
-      ],
-      "source": "./plugins/suno-by-ace-data-cloud"
-    },
-    {
       "name": "seedance-by-ace-data-cloud",
       "version": "0.1.3",
       "description": "Seedance by Ace Data Cloud: create video, query the same asynchronous task, and retrieve its final media link.",
@@ -185,25 +165,6 @@
         "copilot"
       ],
       "source": "./plugins/wan-by-ace-data-cloud"
-    },
-    {
-      "name": "google-search-by-ace-data-cloud",
-      "version": "0.1.3",
-      "description": "Find public package migration documentation and release notes before proposing repository changes.",
-      "author": {
-        "name": "Ace Data Cloud",
-        "url": "https://github.com/AceDataCloud"
-      },
-      "homepage": "https://github.com/AceDataCloud/CopilotPlugins",
-      "repository": "https://github.com/AceDataCloud/CopilotPlugins",
-      "license": "MIT",
-      "keywords": [
-        "serp",
-        "google-search",
-        "documentation",
-        "copilot"
-      ],
-      "source": "./plugins/google-search-by-ace-data-cloud"
     }
   ]
 }

@@ -1,13 +1,5 @@
 [
   {
-    "plugin": "suno-by-ace-data-cloud",
-    "path": "plugins/suno-by-ace-data-cloud/assets/icon.png",
-    "source_url": "https://github.com/AceDataCloud/MCPs/blob/4a2abb23a6f19ea8460c4883dabb5ad378a428b7/suno/vscode/icon.png",
-    "blob_sha": "97eb82e643e7165a4c24481c0552602e09371e1a",
-    "date": "2026-10-18",
-    "purpose": "existing service icon in README; Ace affiliation explicit, no fake product screenshot"
-  },
-  {
     "plugin": "seedance-by-ace-data-cloud",
     "path": "plugins/seedance-by-ace-data-cloud/assets/icon.png",
     "source_url": "https://github.com/AceDataCloud/MCPs/blob/4a2abb23a6f19ea8460c4883dabb5ad378a428b7/seedance/vscode/icon.png",
@@ -79,19 +71,6 @@
     "source_url": "https://github.com/AceDataCloud/WanMCP/blob/8bcecf8f2295640e5e55350a41c91d986d4c2963/vscode/icon.png",
     "blob_sha": "e99d88305576c6da8a50087ba53bb26c572dd4c2",
     "sha256": "b484933851105ea7b253d22c6cc3d8350e9345fd03aba16568a51de69f8bd2b5",
-    "dimensions": [
-      256,
-      256
-    ],
-    "date": "2026-11-30",
-    "purpose": "existing product icon from pinned published MCP source"
-  },
-  {
-    "plugin": "google-search-by-ace-data-cloud",
-    "path": "plugins/google-search-by-ace-data-cloud/assets/icon.png",
-    "source_url": "https://github.com/AceDataCloud/SerpMCP/blob/287f279f2fff1f6715b61f9951970db70f4d1d90/vscode/icon.png",
-    "blob_sha": "b2fb672e165f4fa8471892955cda1091c74a4ca0",
-    "sha256": "cf8b5ead614e5ef7aed0f0a3de1b490563a3812c00f5328ec66d8efc16a2bfc1",
     "dimensions": [
       256,
       256
