@@ -4,21 +4,21 @@ Google Search and Suno now publish independently from their MCP repositories. Th
 
 ## Migrate Google Search or Suno
 
-Uninstall the old copy of the service you use, then install its successor. Keep the existing application key in your private environment.
+Register the new catalog once with `copilot plugin marketplace add AceDataCloud/MCPs`. In `copilot plugin list`, find the old service ID and uninstall that exact entry before installing the current ID. Keep the existing application key in your private environment.
 
-| Service | Old marketplace installation | Current installation |
+| Service | Previous IDs | Install |
 | --- | --- | --- |
-| Google Search | `copilot plugin uninstall google-search-by-ace-data-cloud@ace-data-cloud` | `copilot plugin marketplace add AceDataCloud/SerpMCP`<br>`copilot plugin install google-search-by-ace-data-cloud@acedatacloud-serp-copilot` |
-| Suno | `copilot plugin uninstall suno-by-ace-data-cloud@ace-data-cloud` | `copilot plugin marketplace add AceDataCloud/SunoMCP`<br>`copilot plugin install suno-by-ace-data-cloud@acedatacloud-suno-copilot` |
+| Google Search | `google-search-by-ace-data-cloud@ace-data-cloud` or `google-search-by-ace-data-cloud@acedatacloud-serp-copilot` | `copilot plugin install google-search@acedatacloud` |
+| Suno | `suno-by-ace-data-cloud@ace-data-cloud` or `suno-by-ace-data-cloud@acedatacloud-suno-copilot` | `copilot plugin install suno@acedatacloud` |
 
-Run `copilot plugin list` and `copilot mcp list` to verify that each selected plugin and its MCP connection appear once. [Google Search releases](https://github.com/AceDataCloud/SerpMCP/releases/tag/github-copilot-v2026.1208.0) · [Suno releases](https://github.com/AceDataCloud/SunoMCP/releases/tag/github-copilot-v2026.1208.0)
+Check `copilot mcp list` for one connection per selected service. [Google Search release](https://github.com/AceDataCloud/SerpMCP/releases/tag/github-copilot-v2026.1208.1) · [Suno release](https://github.com/AceDataCloud/SunoMCP/releases/tag/github-copilot-v2026.1208.1)
 
 ## Service catalog
 
 | Plugin | Use | Setup |
 | --- | --- | --- |
 | ACE Music by Ace Data Cloud | Songs, lyrics, reference upload, covers, mashups and original-task lookup | [English](plugins/ace-music-by-ace-data-cloud/README.md) / [中文](plugins/ace-music-by-ace-data-cloud/README.zh-CN.md) |
-| Suno by Ace Data Cloud | Music generation and existing audio-task lookup | [English](https://github.com/AceDataCloud/SunoMCP/blob/main/github-copilot/README.md) / [中文](https://github.com/AceDataCloud/SunoMCP/blob/main/github-copilot/README.zh-CN.md) |
+| Suno | Music generation and existing audio-task lookup | [English](https://github.com/AceDataCloud/SunoMCP/blob/main/github-copilot/README.md) / [中文](https://github.com/AceDataCloud/SunoMCP/blob/main/github-copilot/README.zh-CN.md) |
 | Seedance by Ace Data Cloud | Video generation and same-task lookup | [English](plugins/seedance-by-ace-data-cloud/README.md) / [中文](plugins/seedance-by-ace-data-cloud/README.zh-CN.md) |
 | HappyHorse by Ace Data Cloud | Video generation and same-task lookup | [English](plugins/happyhorse-by-ace-data-cloud/README.md) / [中文](plugins/happyhorse-by-ace-data-cloud/README.zh-CN.md) |
 | GPT Image by Ace Data Cloud | Image generation/editing and same-task lookup | [English](plugins/gpt-image-by-ace-data-cloud/README.md) / [中文](plugins/gpt-image-by-ace-data-cloud/README.zh-CN.md) |
@@ -26,7 +26,7 @@ Run `copilot plugin list` and `copilot mcp list` to verify that each selected pl
 | Veo by Ace Data Cloud | Playback regression fixture review with original task lookup | [English](plugins/veo-by-ace-data-cloud/README.md) / [中文](plugins/veo-by-ace-data-cloud/README.zh-CN.md) |
 | Seedream by Ace Data Cloud | Visual regression fixture review with original task lookup | [English](plugins/seedream-by-ace-data-cloud/README.md) / [中文](plugins/seedream-by-ace-data-cloud/README.zh-CN.md) |
 | Wan by Ace Data Cloud | Media pipeline fixture review with original task lookup | [English](plugins/wan-by-ace-data-cloud/README.md) / [中文](plugins/wan-by-ace-data-cloud/README.zh-CN.md) |
-| Google Search (SERP) by Ace Data Cloud | Public dependency migration and release-note evidence | [English](https://github.com/AceDataCloud/SerpMCP/blob/main/github-copilot/README.md) / [中文](https://github.com/AceDataCloud/SerpMCP/blob/main/github-copilot/README.zh-CN.md) |
+| Google Search | Public dependency migration and release-note evidence | [English](https://github.com/AceDataCloud/SerpMCP/blob/main/github-copilot/README.md) / [中文](https://github.com/AceDataCloud/SerpMCP/blob/main/github-copilot/README.zh-CN.md) |
 
 Ace Data Cloud maintains this publisher marketplace for GitHub Copilot CLI.
 

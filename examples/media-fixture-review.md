@@ -4,7 +4,7 @@ Use this workflow when reviewing a repository's asset references or test fixture
 
 | Repository task | Plugin | Tool |
 | --- | --- | --- |
-| Verify the reference audio for an audio-player example | `suno-by-ace-data-cloud@acedatacloud-suno-copilot` | `suno_get_task` |
+| Verify the reference audio for an audio-player example | `suno@acedatacloud` | `suno_get_task` |
 | Check the clip used by a motion-layout regression test | `seedance-by-ace-data-cloud@ace-data-cloud` | `seedance_get_task` |
 | Check the source clip referenced in a video-pipeline integration test | `happyhorse-by-ace-data-cloud@ace-data-cloud` | `happyhorse_get_task` |
 | Review the image referenced in a component screenshot test | `gpt-image-by-ace-data-cloud@ace-data-cloud` | `openai_get_task` |
